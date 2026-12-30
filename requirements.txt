@@ -1,0 +1,4 @@
+gradio==5.23.3
+jupyterlab
+ipython
+requests
